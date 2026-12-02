@@ -1,0 +1,21 @@
+{
+  "tooltip": "Displey",
+  "title": "Displey",
+  "builtIn": "Ichki",
+  "builtInDisplay": "Ichki displey",
+  "displayOff": "Oʻchirilgan",
+  "turnOn": "Yoqish",
+  "turnOff": "Oʻchirish",
+  "off": "oʻchiq",
+  "offHint": "Bu displey oʻchirilgan. Sozlamalarini oʻzgartirish uchun uni yoqing.",
+  "arrangeHint": "Displeylarni joylash uchun ularni torting",
+  "resolution": "Ruxsat",
+  "refreshRate": "Yangilanish chastotasi",
+  "brightness": "Yorqinlik",
+  "textSize": "Matn oʻlchami",
+  "scale": "Masshtab",
+  "apply": "Qoʻllash",
+  "reset": "Tiklash",
+  "pendingHint": "Hali qoʻllanmagan",
+  "sessionHint": "Hyprland qayta yuklanguncha amal qiladi"
+}

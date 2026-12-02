@@ -1,0 +1,21 @@
+{
+  "tooltip": "Zaslon",
+  "title": "Zaslon",
+  "builtIn": "Vgrajen",
+  "builtInDisplay": "Vgrajen zaslon",
+  "displayOff": "Izklopljen",
+  "turnOn": "Vklopi",
+  "turnOff": "Izklopi",
+  "off": "izklj.",
+  "offHint": "Ta zaslon je izklopljen. Vklopite ga, da spremenite nastavitve.",
+  "arrangeHint": "Povlecite zaslone, da jih razporedite",
+  "resolution": "Ločljivost",
+  "refreshRate": "Hitrost osveževanja",
+  "brightness": "Svetlost",
+  "textSize": "Velikost besedila",
+  "scale": "Merilo",
+  "apply": "Uveljavi",
+  "reset": "Ponastavi",
+  "pendingHint": "Še ni uveljavljeno",
+  "sessionHint": "Velja do ponovnega nalaganja Hyprlanda"
+}

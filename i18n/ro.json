@@ -1,0 +1,21 @@
+{
+  "tooltip": "Ecran",
+  "title": "Ecran",
+  "builtIn": "Integrat",
+  "builtInDisplay": "Ecran integrat",
+  "displayOff": "Oprit",
+  "turnOn": "Pornește",
+  "turnOff": "Oprește",
+  "off": "oprit",
+  "offHint": "Acest ecran este oprit. Pornește-l ca să-i schimbi setările.",
+  "arrangeHint": "Trage ecranele ca să le aranjezi",
+  "resolution": "Rezoluție",
+  "refreshRate": "Rată de reîmprospătare",
+  "brightness": "Luminozitate",
+  "textSize": "Mărime text",
+  "scale": "Scalare",
+  "apply": "Aplică",
+  "reset": "Resetează",
+  "pendingHint": "Încă neaplicat",
+  "sessionHint": "Rămâne până la reîncărcarea Hyprland"
+}

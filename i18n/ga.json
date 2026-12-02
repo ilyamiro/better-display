@@ -1,0 +1,21 @@
+{
+  "tooltip": "Scáileán",
+  "title": "Scáileán",
+  "builtIn": "Ionsuite",
+  "builtInDisplay": "Scáileán ionsuite",
+  "displayOff": "Múchta",
+  "turnOn": "Cuir air",
+  "turnOff": "Múch",
+  "off": "múchta",
+  "offHint": "Tá an scáileán seo múchta. Cuir air é chun a shocruithe a athrú.",
+  "arrangeHint": "Tarraing na scáileáin chun iad a shocrú",
+  "resolution": "Taifeach",
+  "refreshRate": "Ráta athnuachana",
+  "brightness": "Gile",
+  "textSize": "Méid téacs",
+  "scale": "Scála",
+  "apply": "Cuir i bhfeidhm",
+  "reset": "Athshocraigh",
+  "pendingHint": "Níor cuireadh i bhfeidhm fós",
+  "sessionHint": "Maireann sé go n-athlódálfar Hyprland"
+}

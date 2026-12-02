@@ -1,0 +1,21 @@
+{
+  "tooltip": "תצוגה",
+  "title": "תצוגה",
+  "builtIn": "מובנית",
+  "builtInDisplay": "תצוגה מובנית",
+  "displayOff": "כבויה",
+  "turnOn": "הפעל",
+  "turnOff": "כבה",
+  "off": "כבויה",
+  "offHint": "התצוגה הזו כבויה. הפעל אותה כדי לשנות את ההגדרות שלה.",
+  "arrangeHint": "גרור תצוגות כדי לסדר אותן",
+  "resolution": "רזולוציה",
+  "refreshRate": "קצב רענון",
+  "brightness": "בהירות",
+  "textSize": "גודל טקסט",
+  "scale": "קנה מידה",
+  "apply": "החל",
+  "reset": "איפוס",
+  "pendingHint": "טרם הוחל",
+  "sessionHint": "בתוקף עד ש-Hyprland ייטען מחדש"
+}

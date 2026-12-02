@@ -1,0 +1,21 @@
+{
+  "tooltip": "Paparan",
+  "title": "Paparan",
+  "builtIn": "Terbina dalam",
+  "builtInDisplay": "Paparan terbina dalam",
+  "displayOff": "Dimatikan",
+  "turnOn": "Hidupkan",
+  "turnOff": "Matikan",
+  "off": "mati",
+  "offHint": "Paparan ini dimatikan. Hidupkan untuk menukar tetapannya.",
+  "arrangeHint": "Seret paparan untuk menyusunnya",
+  "resolution": "Resolusi",
+  "refreshRate": "Kadar segar semula",
+  "brightness": "Kecerahan",
+  "textSize": "Saiz teks",
+  "scale": "Skala",
+  "apply": "Gunakan",
+  "reset": "Tetap semula",
+  "pendingHint": "Belum digunakan",
+  "sessionHint": "Kekal sehingga Hyprland dimuat semula"
+}

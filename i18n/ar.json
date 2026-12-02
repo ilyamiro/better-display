@@ -1,0 +1,21 @@
+{
+  "tooltip": "الشاشة",
+  "title": "الشاشة",
+  "builtIn": "مدمجة",
+  "builtInDisplay": "الشاشة المدمجة",
+  "displayOff": "متوقفة",
+  "turnOn": "تشغيل",
+  "turnOff": "إيقاف",
+  "off": "متوقفة",
+  "offHint": "هذه الشاشة متوقفة. شغّلها لتغيير إعداداتها.",
+  "arrangeHint": "اسحب الشاشات لترتيبها",
+  "resolution": "الدقة",
+  "refreshRate": "معدل التحديث",
+  "brightness": "السطوع",
+  "textSize": "حجم النص",
+  "scale": "القياس",
+  "apply": "تطبيق",
+  "reset": "إعادة تعيين",
+  "pendingHint": "لم يُطبَّق بعد",
+  "sessionHint": "يبقى حتى إعادة تحميل Hyprland"
+}

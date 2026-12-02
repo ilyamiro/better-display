@@ -1,0 +1,21 @@
+{
+  "tooltip": "Scherm",
+  "title": "Scherm",
+  "builtIn": "Ingebouwd",
+  "builtInDisplay": "Ingebouwd scherm",
+  "displayOff": "Uitgeschakeld",
+  "turnOn": "Inschakelen",
+  "turnOff": "Uitschakelen",
+  "off": "uit",
+  "offHint": "Dit scherm staat uit. Schakel het in om de instellingen te wijzigen.",
+  "arrangeHint": "Sleep schermen om ze te ordenen",
+  "resolution": "Resolutie",
+  "refreshRate": "Verversingssnelheid",
+  "brightness": "Helderheid",
+  "textSize": "Tekstgrootte",
+  "scale": "Schaal",
+  "apply": "Toepassen",
+  "reset": "Herstellen",
+  "pendingHint": "Nog niet toegepast",
+  "sessionHint": "Geldt tot Hyprland herlaadt"
+}

@@ -1,0 +1,21 @@
+{
+  "tooltip": "Kijelző",
+  "title": "Kijelző",
+  "builtIn": "Beépített",
+  "builtInDisplay": "Beépített kijelző",
+  "displayOff": "Kikapcsolva",
+  "turnOn": "Bekapcsolás",
+  "turnOff": "Kikapcsolás",
+  "off": "ki",
+  "offHint": "Ez a kijelző ki van kapcsolva. Kapcsold be a beállításai módosításához.",
+  "arrangeHint": "Húzd a kijelzőket az elrendezésükhöz",
+  "resolution": "Felbontás",
+  "refreshRate": "Frissítési gyakoriság",
+  "brightness": "Fényerő",
+  "textSize": "Szövegméret",
+  "scale": "Méretarány",
+  "apply": "Alkalmaz",
+  "reset": "Visszaállítás",
+  "pendingHint": "Még nincs alkalmazva",
+  "sessionHint": "A Hyprland újratöltéséig marad"
+}

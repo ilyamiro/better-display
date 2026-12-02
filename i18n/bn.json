@@ -1,0 +1,21 @@
+{
+  "tooltip": "ডিসপ্লে",
+  "title": "ডিসপ্লে",
+  "builtIn": "বিল্ট-ইন",
+  "builtInDisplay": "বিল্ট-ইন ডিসপ্লে",
+  "displayOff": "বন্ধ",
+  "turnOn": "চালু করুন",
+  "turnOff": "বন্ধ করুন",
+  "off": "বন্ধ",
+  "offHint": "এই ডিসপ্লেটি বন্ধ। সেটিংস বদলাতে এটি চালু করুন।",
+  "arrangeHint": "সাজাতে ডিসপ্লেগুলো টেনে আনুন",
+  "resolution": "রেজোলিউশন",
+  "refreshRate": "রিফ্রেশ রেট",
+  "brightness": "উজ্জ্বলতা",
+  "textSize": "টেক্সট সাইজ",
+  "scale": "স্কেল",
+  "apply": "প্রয়োগ করুন",
+  "reset": "রিসেট",
+  "pendingHint": "এখনও প্রয়োগ হয়নি",
+  "sessionHint": "Hyprland রিলোড হওয়া পর্যন্ত থাকবে"
+}

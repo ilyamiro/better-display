@@ -1,0 +1,21 @@
+{
+  "tooltip": "Écran",
+  "title": "Écran",
+  "builtIn": "Intégré",
+  "builtInDisplay": "Écran intégré",
+  "displayOff": "Éteint",
+  "turnOn": "Allumer",
+  "turnOff": "Éteindre",
+  "off": "éteint",
+  "offHint": "Cet écran est éteint. Allumez-le pour modifier ses réglages.",
+  "arrangeHint": "Faites glisser les écrans pour les disposer",
+  "resolution": "Résolution",
+  "refreshRate": "Fréquence de rafraîchissement",
+  "brightness": "Luminosité",
+  "textSize": "Taille du texte",
+  "scale": "Échelle",
+  "apply": "Appliquer",
+  "reset": "Réinitialiser",
+  "pendingHint": "Pas encore appliqué",
+  "sessionHint": "Valable jusqu'au rechargement de Hyprland"
+}

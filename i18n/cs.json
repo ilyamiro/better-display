@@ -1,0 +1,21 @@
+{
+  "tooltip": "Displej",
+  "title": "Displej",
+  "builtIn": "Vestavěný",
+  "builtInDisplay": "Vestavěný displej",
+  "displayOff": "Vypnuto",
+  "turnOn": "Zapnout",
+  "turnOff": "Vypnout",
+  "off": "vyp.",
+  "offHint": "Tento displej je vypnutý. Zapněte ho, abyste mohli změnit jeho nastavení.",
+  "arrangeHint": "Přetažením displeje uspořádáte",
+  "resolution": "Rozlišení",
+  "refreshRate": "Obnovovací frekvence",
+  "brightness": "Jas",
+  "textSize": "Velikost textu",
+  "scale": "Měřítko",
+  "apply": "Použít",
+  "reset": "Obnovit",
+  "pendingHint": "Zatím nepoužito",
+  "sessionHint": "Platí do opětovného načtení Hyprlandu"
+}

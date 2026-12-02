@@ -1,0 +1,21 @@
+{
+  "tooltip": "Skjár",
+  "title": "Skjár",
+  "builtIn": "Innbyggður",
+  "builtInDisplay": "Innbyggður skjár",
+  "displayOff": "Slökkt",
+  "turnOn": "Kveikja",
+  "turnOff": "Slökkva",
+  "off": "slökkt",
+  "offHint": "Slökkt er á þessum skjá. Kveiktu á honum til að breyta stillingum hans.",
+  "arrangeHint": "Dragðu skjái til að raða þeim",
+  "resolution": "Upplausn",
+  "refreshRate": "Endurnýjunartíðni",
+  "brightness": "Birtustig",
+  "textSize": "Textastærð",
+  "scale": "Kvarði",
+  "apply": "Nota",
+  "reset": "Endurstilla",
+  "pendingHint": "Ekki notað enn",
+  "sessionHint": "Gildir þar til Hyprland endurhleðst"
+}

@@ -1,0 +1,21 @@
+{
+  "tooltip": "จอภาพ",
+  "title": "จอภาพ",
+  "builtIn": "ในตัว",
+  "builtInDisplay": "จอภาพในตัว",
+  "displayOff": "ปิดอยู่",
+  "turnOn": "เปิด",
+  "turnOff": "ปิด",
+  "off": "ปิด",
+  "offHint": "จอภาพนี้ปิดอยู่ เปิดเพื่อเปลี่ยนการตั้งค่า",
+  "arrangeHint": "ลากจอภาพเพื่อจัดเรียง",
+  "resolution": "ความละเอียด",
+  "refreshRate": "อัตรารีเฟรช",
+  "brightness": "ความสว่าง",
+  "textSize": "ขนาดข้อความ",
+  "scale": "มาตราส่วน",
+  "apply": "นำไปใช้",
+  "reset": "รีเซ็ต",
+  "pendingHint": "ยังไม่ได้นำไปใช้",
+  "sessionHint": "ใช้จนกว่า Hyprland จะโหลดใหม่"
+}

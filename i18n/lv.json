@@ -1,0 +1,21 @@
+{
+  "tooltip": "Ekrāns",
+  "title": "Ekrāns",
+  "builtIn": "Iebūvēts",
+  "builtInDisplay": "Iebūvētais ekrāns",
+  "displayOff": "Izslēgts",
+  "turnOn": "Ieslēgt",
+  "turnOff": "Izslēgt",
+  "off": "izsl.",
+  "offHint": "Šis ekrāns ir izslēgts. Ieslēdziet to, lai mainītu iestatījumus.",
+  "arrangeHint": "Velciet ekrānus, lai tos izkārtotu",
+  "resolution": "Izšķirtspēja",
+  "refreshRate": "Atsvaidzes intensitāte",
+  "brightness": "Spilgtums",
+  "textSize": "Teksta izmērs",
+  "scale": "Mērogs",
+  "apply": "Lietot",
+  "reset": "Atiestatīt",
+  "pendingHint": "Vēl nav lietots",
+  "sessionHint": "Darbojas līdz Hyprland pārlādei"
+}

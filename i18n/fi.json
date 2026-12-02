@@ -1,0 +1,21 @@
+{
+  "tooltip": "Näyttö",
+  "title": "Näyttö",
+  "builtIn": "Sisäinen",
+  "builtInDisplay": "Sisäinen näyttö",
+  "displayOff": "Pois päältä",
+  "turnOn": "Kytke päälle",
+  "turnOff": "Kytke pois",
+  "off": "pois",
+  "offHint": "Tämä näyttö on pois päältä. Kytke se päälle muuttaaksesi asetuksia.",
+  "arrangeHint": "Järjestä näytöt vetämällä",
+  "resolution": "Tarkkuus",
+  "refreshRate": "Virkistystaajuus",
+  "brightness": "Kirkkaus",
+  "textSize": "Tekstin koko",
+  "scale": "Skaalaus",
+  "apply": "Käytä",
+  "reset": "Palauta",
+  "pendingHint": "Ei vielä käytössä",
+  "sessionHint": "Voimassa, kunnes Hyprland ladataan uudelleen"
+}

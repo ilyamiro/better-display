@@ -1,0 +1,21 @@
+{
+  "tooltip": "ディスプレイ",
+  "title": "ディスプレイ",
+  "builtIn": "内蔵",
+  "builtInDisplay": "内蔵ディスプレイ",
+  "displayOff": "オフ",
+  "turnOn": "オンにする",
+  "turnOff": "オフにする",
+  "off": "オフ",
+  "offHint": "このディスプレイはオフです。設定を変更するにはオンにしてください。",
+  "arrangeHint": "ドラッグしてディスプレイを並べ替え",
+  "resolution": "解像度",
+  "refreshRate": "リフレッシュレート",
+  "brightness": "明るさ",
+  "textSize": "文字サイズ",
+  "scale": "倍率",
+  "apply": "適用",
+  "reset": "リセット",
+  "pendingHint": "まだ適用されていません",
+  "sessionHint": "Hyprland の再読み込みまで有効"
+}

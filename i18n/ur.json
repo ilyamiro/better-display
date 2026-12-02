@@ -1,0 +1,21 @@
+{
+  "tooltip": "ڈسپلے",
+  "title": "ڈسپلے",
+  "builtIn": "اندرونی",
+  "builtInDisplay": "اندرونی ڈسپلے",
+  "displayOff": "بند",
+  "turnOn": "چالو کریں",
+  "turnOff": "بند کریں",
+  "off": "بند",
+  "offHint": "یہ ڈسپلے بند ہے۔ اس کی سیٹنگز بدلنے کے لیے اسے چالو کریں۔",
+  "arrangeHint": "ترتیب دینے کے لیے ڈسپلے گھسیٹیں",
+  "resolution": "ریزولیوشن",
+  "refreshRate": "ریفریش ریٹ",
+  "brightness": "چمک",
+  "textSize": "متن کا سائز",
+  "scale": "اسکیل",
+  "apply": "لاگو کریں",
+  "reset": "ری سیٹ",
+  "pendingHint": "ابھی لاگو نہیں ہوا",
+  "sessionHint": "Hyprland دوبارہ لوڈ ہونے تک رہے گا"
+}

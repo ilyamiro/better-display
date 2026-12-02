@@ -1,0 +1,21 @@
+{
+  "tooltip": "Zaslon",
+  "title": "Zaslon",
+  "builtIn": "Ugrađeni",
+  "builtInDisplay": "Ugrađeni zaslon",
+  "displayOff": "Isključen",
+  "turnOn": "Uključi",
+  "turnOff": "Isključi",
+  "off": "isklj.",
+  "offHint": "Ovaj zaslon je isključen. Uključi ga da promijeniš postavke.",
+  "arrangeHint": "Povuci zaslone da ih rasporediš",
+  "resolution": "Razlučivost",
+  "refreshRate": "Frekvencija osvježavanja",
+  "brightness": "Svjetlina",
+  "textSize": "Veličina teksta",
+  "scale": "Skala",
+  "apply": "Primijeni",
+  "reset": "Vrati",
+  "pendingHint": "Još nije primijenjeno",
+  "sessionHint": "Vrijedi dok se Hyprland ne učita ponovno"
+}

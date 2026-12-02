@@ -1,0 +1,21 @@
+{
+  "tooltip": "Kuvar",
+  "title": "Kuvar",
+  "builtIn": "Sisseehitatud",
+  "builtInDisplay": "Sisseehitatud kuvar",
+  "displayOff": "Välja lülitatud",
+  "turnOn": "Lülita sisse",
+  "turnOff": "Lülita välja",
+  "off": "väljas",
+  "offHint": "See kuvar on välja lülitatud. Lülita see sisse, et seadeid muuta.",
+  "arrangeHint": "Lohista kuvareid nende paigutamiseks",
+  "resolution": "Eraldusvõime",
+  "refreshRate": "Värskendussagedus",
+  "brightness": "Heledus",
+  "textSize": "Teksti suurus",
+  "scale": "Skaala",
+  "apply": "Rakenda",
+  "reset": "Lähtesta",
+  "pendingHint": "Pole veel rakendatud",
+  "sessionHint": "Kehtib kuni Hyprlandi uuesti laadimiseni"
+}

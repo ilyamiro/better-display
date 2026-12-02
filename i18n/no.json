@@ -1,0 +1,21 @@
+{
+  "tooltip": "Skjerm",
+  "title": "Skjerm",
+  "builtIn": "Innebygd",
+  "builtInDisplay": "Innebygd skjerm",
+  "displayOff": "Slått av",
+  "turnOn": "Slå på",
+  "turnOff": "Slå av",
+  "off": "av",
+  "offHint": "Denne skjermen er slått av. Slå den på for å endre innstillingene.",
+  "arrangeHint": "Dra skjermene for å ordne dem",
+  "resolution": "Oppløsning",
+  "refreshRate": "Oppdateringsfrekvens",
+  "brightness": "Lysstyrke",
+  "textSize": "Tekststørrelse",
+  "scale": "Skala",
+  "apply": "Bruk",
+  "reset": "Tilbakestill",
+  "pendingHint": "Ikke brukt ennå",
+  "sessionHint": "Gjelder til Hyprland lastes inn på nytt"
+}

@@ -1,0 +1,21 @@
+{
+  "tooltip": "Pantalla",
+  "title": "Pantalla",
+  "builtIn": "Integrada",
+  "builtInDisplay": "Pantalla integrada",
+  "displayOff": "Apagada",
+  "turnOn": "Encender",
+  "turnOff": "Apagar",
+  "off": "apagada",
+  "offHint": "Esta pantalla está apagada. Enciéndela para cambiar su configuración.",
+  "arrangeHint": "Arrastra las pantallas para ordenarlas",
+  "resolution": "Resolución",
+  "refreshRate": "Frecuencia de actualización",
+  "brightness": "Brillo",
+  "textSize": "Tamaño del texto",
+  "scale": "Escala",
+  "apply": "Aplicar",
+  "reset": "Restablecer",
+  "pendingHint": "Aún no se aplicó",
+  "sessionHint": "Dura hasta que Hyprland se recargue"
+}

@@ -1,0 +1,21 @@
+{
+  "tooltip": "Skrini",
+  "title": "Skrini",
+  "builtIn": "Iliyojengwa ndani",
+  "builtInDisplay": "Skrini iliyojengwa ndani",
+  "displayOff": "Imezimwa",
+  "turnOn": "Washa",
+  "turnOff": "Zima",
+  "off": "imezimwa",
+  "offHint": "Skrini hii imezimwa. Iwashe ili kubadilisha mipangilio yake.",
+  "arrangeHint": "Buruta skrini ili kuzipanga",
+  "resolution": "Ubora",
+  "refreshRate": "Kiwango cha kuonyesha upya",
+  "brightness": "Mwangaza",
+  "textSize": "Ukubwa wa maandishi",
+  "scale": "Kipimo",
+  "apply": "Tekeleza",
+  "reset": "Weka upya",
+  "pendingHint": "Bado haijatekelezwa",
+  "sessionHint": "Hudumu hadi Hyprland ipakie upya"
+}

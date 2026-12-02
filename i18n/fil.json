@@ -1,0 +1,21 @@
+{
+  "tooltip": "Display",
+  "title": "Display",
+  "builtIn": "Built-in",
+  "builtInDisplay": "Built-in na display",
+  "displayOff": "Naka-off",
+  "turnOn": "I-on",
+  "turnOff": "I-off",
+  "off": "off",
+  "offHint": "Naka-off ang display na ito. I-on ito para baguhin ang mga setting nito.",
+  "arrangeHint": "I-drag ang mga display para ayusin",
+  "resolution": "Resolution",
+  "refreshRate": "Refresh rate",
+  "brightness": "Liwanag",
+  "textSize": "Laki ng teksto",
+  "scale": "Iskala",
+  "apply": "Ilapat",
+  "reset": "I-reset",
+  "pendingHint": "Hindi pa nailalapat",
+  "sessionHint": "Hanggang mag-reload ang Hyprland"
+}

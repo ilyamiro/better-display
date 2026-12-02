@@ -1,0 +1,21 @@
+{
+  "tooltip": "Ecrã",
+  "title": "Ecrã",
+  "builtIn": "Integrado",
+  "builtInDisplay": "Ecrã integrado",
+  "displayOff": "Desligado",
+  "turnOn": "Ligar",
+  "turnOff": "Desligar",
+  "off": "desligado",
+  "offHint": "Este ecrã está desligado. Ligue-o para alterar as definições.",
+  "arrangeHint": "Arraste os ecrãs para os organizar",
+  "resolution": "Resolução",
+  "refreshRate": "Taxa de atualização",
+  "brightness": "Brilho",
+  "textSize": "Tamanho do texto",
+  "scale": "Escala",
+  "apply": "Aplicar",
+  "reset": "Repor",
+  "pendingHint": "Ainda não aplicado",
+  "sessionHint": "Dura até o Hyprland recarregar"
+}

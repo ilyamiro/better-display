@@ -1,0 +1,21 @@
+{
+  "tooltip": "显示器",
+  "title": "显示器",
+  "builtIn": "内置",
+  "builtInDisplay": "内置显示器",
+  "displayOff": "已关闭",
+  "turnOn": "打开",
+  "turnOff": "关闭",
+  "off": "关闭",
+  "offHint": "此显示器已关闭。打开后即可更改设置。",
+  "arrangeHint": "拖动显示器以排列",
+  "resolution": "分辨率",
+  "refreshRate": "刷新率",
+  "brightness": "亮度",
+  "textSize": "文字大小",
+  "scale": "缩放",
+  "apply": "应用",
+  "reset": "重置",
+  "pendingHint": "尚未应用",
+  "sessionHint": "在 Hyprland 重新加载前有效"
+}

@@ -1,0 +1,21 @@
+{
+  "tooltip": "Ekran",
+  "title": "Ekran",
+  "builtIn": "Wbudowany",
+  "builtInDisplay": "Wbudowany ekran",
+  "displayOff": "Wyłączony",
+  "turnOn": "Włącz",
+  "turnOff": "Wyłącz",
+  "off": "wył.",
+  "offHint": "Ten ekran jest wyłączony. Włącz go, aby zmienić jego ustawienia.",
+  "arrangeHint": "Przeciągnij ekrany, aby je ułożyć",
+  "resolution": "Rozdzielczość",
+  "refreshRate": "Częstotliwość odświeżania",
+  "brightness": "Jasność",
+  "textSize": "Rozmiar tekstu",
+  "scale": "Skala",
+  "apply": "Zastosuj",
+  "reset": "Resetuj",
+  "pendingHint": "Jeszcze nie zastosowano",
+  "sessionHint": "Obowiązuje do przeładowania Hyprlanda"
+}

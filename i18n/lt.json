@@ -1,0 +1,21 @@
+{
+  "tooltip": "Ekranas",
+  "title": "Ekranas",
+  "builtIn": "Integruotas",
+  "builtInDisplay": "Integruotas ekranas",
+  "displayOff": "Išjungtas",
+  "turnOn": "Įjungti",
+  "turnOff": "Išjungti",
+  "off": "išj.",
+  "offHint": "Šis ekranas išjungtas. Įjunkite jį, kad pakeistumėte nustatymus.",
+  "arrangeHint": "Vilkite ekranus, kad juos išdėstytumėte",
+  "resolution": "Raiška",
+  "refreshRate": "Atnaujinimo dažnis",
+  "brightness": "Ryškumas",
+  "textSize": "Teksto dydis",
+  "scale": "Mastelis",
+  "apply": "Taikyti",
+  "reset": "Atkurti",
+  "pendingHint": "Dar nepritaikyta",
+  "sessionHint": "Galioja, kol Hyprland bus įkeltas iš naujo"
+}

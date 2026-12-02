@@ -1,0 +1,21 @@
+{
+  "tooltip": "Màn hình",
+  "title": "Màn hình",
+  "builtIn": "Tích hợp",
+  "builtInDisplay": "Màn hình tích hợp",
+  "displayOff": "Đã tắt",
+  "turnOn": "Bật",
+  "turnOff": "Tắt",
+  "off": "tắt",
+  "offHint": "Màn hình này đang tắt. Hãy bật để thay đổi cài đặt.",
+  "arrangeHint": "Kéo các màn hình để sắp xếp",
+  "resolution": "Độ phân giải",
+  "refreshRate": "Tần số quét",
+  "brightness": "Độ sáng",
+  "textSize": "Cỡ chữ",
+  "scale": "Tỷ lệ",
+  "apply": "Áp dụng",
+  "reset": "Đặt lại",
+  "pendingHint": "Chưa áp dụng",
+  "sessionHint": "Giữ đến khi Hyprland tải lại"
+}

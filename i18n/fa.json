@@ -1,0 +1,21 @@
+{
+  "tooltip": "نمایشگر",
+  "title": "نمایشگر",
+  "builtIn": "داخلی",
+  "builtInDisplay": "نمایشگر داخلی",
+  "displayOff": "خاموش",
+  "turnOn": "روشن کردن",
+  "turnOff": "خاموش کردن",
+  "off": "خاموش",
+  "offHint": "این نمایشگر خاموش است. برای تغییر تنظیمات آن را روشن کنید.",
+  "arrangeHint": "برای چیدن نمایشگرها آن‌ها را بکشید",
+  "resolution": "وضوح",
+  "refreshRate": "نرخ تازه‌سازی",
+  "brightness": "روشنایی",
+  "textSize": "اندازه متن",
+  "scale": "مقیاس",
+  "apply": "اعمال",
+  "reset": "بازنشانی",
+  "pendingHint": "هنوز اعمال نشده",
+  "sessionHint": "تا بارگذاری دوباره Hyprland می‌ماند"
+}

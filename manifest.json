@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "ilyamiro.better-display",
+  "name": "Better display",
+  "version": "0.1.0",
+  "author": "ilyamiro",
+  "license": "MIT",
+  "description": "A redesigned display panel: resolution, refresh rate, rotation, layout, brightness, text size and scale",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Better display",
+    "description": "Display settings with a monitor preview",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.monitor"
+  }
+}

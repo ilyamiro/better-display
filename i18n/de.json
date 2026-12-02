@@ -1,0 +1,21 @@
+{
+  "tooltip": "Bildschirm",
+  "title": "Bildschirm",
+  "builtIn": "Integriert",
+  "builtInDisplay": "Integrierter Bildschirm",
+  "displayOff": "Ausgeschaltet",
+  "turnOn": "Einschalten",
+  "turnOff": "Ausschalten",
+  "off": "aus",
+  "offHint": "Dieser Bildschirm ist aus. Schalte ihn ein, um seine Einstellungen zu ändern.",
+  "arrangeHint": "Ziehe Bildschirme, um sie anzuordnen",
+  "resolution": "Auflösung",
+  "refreshRate": "Bildwiederholrate",
+  "brightness": "Helligkeit",
+  "textSize": "Textgröße",
+  "scale": "Skalierung",
+  "apply": "Übernehmen",
+  "reset": "Zurücksetzen",
+  "pendingHint": "Noch nicht übernommen",
+  "sessionHint": "Gilt bis Hyprland neu lädt"
+}

@@ -1,0 +1,21 @@
+{
+  "tooltip": "Ekran",
+  "title": "Ekran",
+  "builtIn": "Dahili",
+  "builtInDisplay": "Dahili ekran",
+  "displayOff": "Kapalı",
+  "turnOn": "Aç",
+  "turnOff": "Kapat",
+  "off": "kapalı",
+  "offHint": "Bu ekran kapalı. Ayarlarını değiştirmek için açın.",
+  "arrangeHint": "Düzenlemek için ekranları sürükleyin",
+  "resolution": "Çözünürlük",
+  "refreshRate": "Yenileme hızı",
+  "brightness": "Parlaklık",
+  "textSize": "Metin boyutu",
+  "scale": "Ölçek",
+  "apply": "Uygula",
+  "reset": "Sıfırla",
+  "pendingHint": "Henüz uygulanmadı",
+  "sessionHint": "Hyprland yeniden yüklenene kadar geçerli"
+}

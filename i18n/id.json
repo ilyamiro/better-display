@@ -1,0 +1,21 @@
+{
+  "tooltip": "Layar",
+  "title": "Layar",
+  "builtIn": "Bawaan",
+  "builtInDisplay": "Layar bawaan",
+  "displayOff": "Mati",
+  "turnOn": "Nyalakan",
+  "turnOff": "Matikan",
+  "off": "mati",
+  "offHint": "Layar ini mati. Nyalakan untuk mengubah pengaturannya.",
+  "arrangeHint": "Seret layar untuk mengaturnya",
+  "resolution": "Resolusi",
+  "refreshRate": "Kecepatan refresh",
+  "brightness": "Kecerahan",
+  "textSize": "Ukuran teks",
+  "scale": "Skala",
+  "apply": "Terapkan",
+  "reset": "Atur ulang",
+  "pendingHint": "Belum diterapkan",
+  "sessionHint": "Berlaku sampai Hyprland dimuat ulang"
+}

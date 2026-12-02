@@ -1,0 +1,21 @@
+{
+  "tooltip": "Display",
+  "title": "Display",
+  "builtIn": "Built-in",
+  "builtInDisplay": "Built-in display",
+  "displayOff": "Turned off",
+  "turnOn": "Turn on",
+  "turnOff": "Turn off",
+  "off": "off",
+  "offHint": "This display is off. Turn it on to change its settings.",
+  "arrangeHint": "Drag displays to arrange them",
+  "resolution": "Resolution",
+  "refreshRate": "Refresh rate",
+  "brightness": "Brightness",
+  "textSize": "Text size",
+  "scale": "Scale",
+  "apply": "Apply",
+  "reset": "Reset",
+  "pendingHint": "Not applied yet",
+  "sessionHint": "Lasts until Hyprland reloads"
+}

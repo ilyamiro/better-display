@@ -1,0 +1,21 @@
+{
+  "tooltip": "디스플레이",
+  "title": "디스플레이",
+  "builtIn": "내장",
+  "builtInDisplay": "내장 디스플레이",
+  "displayOff": "꺼짐",
+  "turnOn": "켜기",
+  "turnOff": "끄기",
+  "off": "꺼짐",
+  "offHint": "이 디스플레이는 꺼져 있습니다. 설정을 바꾸려면 켜세요.",
+  "arrangeHint": "디스플레이를 드래그해 배치하세요",
+  "resolution": "해상도",
+  "refreshRate": "주사율",
+  "brightness": "밝기",
+  "textSize": "텍스트 크기",
+  "scale": "배율",
+  "apply": "적용",
+  "reset": "재설정",
+  "pendingHint": "아직 적용되지 않음",
+  "sessionHint": "Hyprland를 다시 불러올 때까지 유지"
+}
