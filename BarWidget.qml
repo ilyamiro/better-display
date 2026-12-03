@@ -6,6 +6,7 @@ import qs.Commons
 import qs.Commons as Commons
 import "display"
 import "display/Model.js" as Model
+import "display/Power.js" as Power
 
 Panel {
   id: root
@@ -48,7 +49,6 @@ Panel {
   property int textPreviewIndex: -1
   property real wheelAccumulator: 0
   property var queue: []
-  property var turnedOff: ({})
   property bool busy: false
 
   property string focusSection: ""
@@ -353,12 +353,16 @@ Panel {
 
   function finishPowerOff(name, raw) {
     var live = raw.length > 262144 ? [] : Model.parseDisplays(raw)
-    var off = Model.pendingOff(live, turnedOff)
+    var off = Model.pendingOff(live, Power.turnedOff())
     var command = Model.canPowerOff(live, name, off) ? powerCommand(name, false) : null
     if (command) off[name] = true
-    turnedOff = off
-    if (command) startAction(command, name)
-    else runNext()
+    Power.setTurnedOff(off)
+    if (command) {
+      startAction(command, name)
+    } else {
+      Power.release(root)
+      runNext()
+    }
   }
 
   function startAction(command, poweringOff) {
@@ -392,6 +396,11 @@ Panel {
     if (next.power === undefined) {
       startAction(next)
     } else if (!next.on) {
+      if (!Power.acquire(root)) {
+        queue = [next].concat(queue)
+        powerWait.restart()
+        return
+      }
       powerCheck.target = next.power
       powerCheck.output = ""
       powerCheck.running = true
@@ -401,9 +410,9 @@ Panel {
         runNext()
         return
       }
-      var off = Object.assign({}, turnedOff)
+      var off = Power.turnedOff()
       delete off[next.power]
-      turnedOff = off
+      Power.setTurnedOff(off)
       startAction(command)
     }
   }
@@ -463,6 +472,22 @@ Panel {
   Component.onCompleted: {
     capabilityProc.running = true
     refresh()
+  }
+
+  Component.onDestruction: Power.release(root)
+
+  Connections {
+    target: Quickshell
+    function onScreensChanged() {
+      var live = Quickshell.screens.map(function(s) { return { name: s.name, enabled: true } })
+      Power.setTurnedOff(Model.pendingOff(live, Power.turnedOff()))
+    }
+  }
+
+  Timer {
+    id: powerWait
+    interval: 100
+    onTriggered: root.runNext()
   }
 
   Timer {
@@ -571,11 +596,15 @@ Panel {
     property string poweringOff: ""
     onExited: function(exitCode) {
       if (exitCode === 0 || !poweringOff) return
-      var off = Object.assign({}, root.turnedOff)
+      var off = Power.turnedOff()
       delete off[poweringOff]
-      root.turnedOff = off
+      Power.setTurnedOff(off)
     }
-    onRunningChanged: if (!running) root.runNext()
+    onRunningChanged: {
+      if (running) return
+      if (poweringOff) Power.release(root)
+      root.runNext()
+    }
   }
 
   Process {

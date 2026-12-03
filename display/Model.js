@@ -113,6 +113,7 @@ function parseDisplays(raw) {
       make: String(d.make || "").slice(0, 64),
       model: String(d.model || "").slice(0, 64),
       enabled: d.disabled !== true,
+      awake: d.dpmsStatus !== false,
       focused: d.focused === true,
       width: Math.max(0, Math.round(Number(d.width) || 0)),
       height: Math.max(0, Math.round(Number(d.height) || 0)),
@@ -368,7 +369,7 @@ function canPowerOff(displays, name, turnedOff) {
   for (var i = 0; i < (displays || []).length; i++) {
     var d = displays[i]
     if (d.name === name) target = d
-    else if (d.enabled && !(turnedOff && turnedOff[d.name])) others++
+    else if (d.enabled && d.awake !== false && !(turnedOff && turnedOff[d.name])) others++
   }
   return !!target && target.enabled && !(turnedOff && turnedOff[name]) && others > 0
 }
