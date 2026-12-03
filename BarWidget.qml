@@ -48,6 +48,7 @@ Panel {
   property int textPreviewIndex: -1
   property real wheelAccumulator: 0
   property var queue: []
+  property var turnedOff: ({})
 
   property string focusSection: ""
   property int selectedIndex: 0
@@ -341,8 +342,26 @@ Panel {
   function togglePower(d) {
     if (!d) return
     if (d.enabled && enabledDisplays.length <= 1) return
-    var expr = Model.monitorExpr({ name: d.name, disabled: d.enabled })
-    if (expr) runAction(["hyprctl", "eval", expr])
+    runAction({ power: d.name, on: !d.enabled })
+  }
+
+  function powerCommand(name, on) {
+    var expr = Model.monitorExpr({ name: name, disabled: !on })
+    return expr ? ["hyprctl", "eval", expr] : null
+  }
+
+  function finishPowerOff(name, raw) {
+    var live = raw.length > 262144 ? [] : Model.parseDisplays(raw)
+    var command = Model.canPowerOff(live, name, turnedOff) ? powerCommand(name, false) : null
+    if (!command) {
+      runNext()
+      return
+    }
+    var off = Object.assign({}, turnedOff)
+    off[name] = true
+    turnedOff = off
+    actionProc.command = command
+    actionProc.running = true
   }
 
   function pickTextSize(index) {
@@ -360,12 +379,31 @@ Panel {
 
   function runNext() {
     if (queue.length === 0) {
+      turnedOff = ({})
       refresh()
       return
     }
-    actionProc.command = queue[0]
+    var next = queue[0]
     queue = queue.slice(1)
-    actionProc.running = true
+    if (next.power === undefined) {
+      actionProc.command = next
+      actionProc.running = true
+    } else if (!next.on) {
+      powerCheck.target = next.power
+      powerCheck.output = ""
+      powerCheck.running = true
+    } else {
+      var command = powerCommand(next.power, true)
+      if (!command) {
+        runNext()
+        return
+      }
+      var off = Object.assign({}, turnedOff)
+      delete off[next.power]
+      turnedOff = off
+      actionProc.command = command
+      actionProc.running = true
+    }
   }
 
   function refresh() {
@@ -529,6 +567,18 @@ Panel {
   Process {
     id: actionProc
     onRunningChanged: if (!running) root.runNext()
+  }
+
+  Process {
+    id: powerCheck
+    property string target: ""
+    property string output: ""
+    command: ["hyprctl", "monitors", "all", "-j"]
+    stdout: StdioCollector {
+      waitForEnd: true
+      onStreamFinished: powerCheck.output = String(text || "")
+    }
+    onRunningChanged: if (!running) root.finishPowerOff(target, output)
   }
 
   BarIconButton {

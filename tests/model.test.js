@@ -101,3 +101,14 @@ test("resolutionOptions fills spare slots with well-known sizes", () => {
   assert.ok(!keys.includes("1856x1392"))
   assert.ok(!keys.includes("1792x1344"))
 })
+
+test("canPowerOff keeps one display on across queued turn-offs", () => {
+  const live = [{ name: "eDP-1", enabled: true }, { name: "HDMI-A-1", enabled: true }, { name: "DP-1", enabled: false }]
+  assert.equal(Model.canPowerOff(live, "eDP-1", {}), true)
+  assert.equal(Model.canPowerOff(live, "HDMI-A-1", { "eDP-1": true }), false)
+  assert.equal(Model.canPowerOff(live, "eDP-1", { "eDP-1": true }), false)
+  assert.equal(Model.canPowerOff(live, "DP-1", {}), false)
+  assert.equal(Model.canPowerOff(live, "missing", {}), false)
+  assert.equal(Model.canPowerOff([], "eDP-1", {}), false)
+  assert.equal(Model.canPowerOff([{ name: "eDP-1", enabled: true }], "eDP-1", {}), false)
+})

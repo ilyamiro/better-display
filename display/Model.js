@@ -362,6 +362,17 @@ function modeString(w, h, rate) {
   return Number(w) + "x" + Number(h) + (r > 0 ? "@" + r : "")
 }
 
+function canPowerOff(displays, name, turnedOff) {
+  var target = null
+  var others = 0
+  for (var i = 0; i < (displays || []).length; i++) {
+    var d = displays[i]
+    if (d.name === name) target = d
+    else if (d.enabled && !(turnedOff && turnedOff[d.name])) others++
+  }
+  return !!target && target.enabled && !(turnedOff && turnedOff[name]) && others > 0
+}
+
 function monitorExpr(rule) {
   if (!rule || !safeName(rule.name)) return ""
   var parts = ["output = \"" + rule.name + "\""]
@@ -414,6 +425,7 @@ if (typeof module !== "undefined") {
     normalizeLayout: normalizeLayout,
     sameLayout: sameLayout,
     settleLayout: settleLayout,
+    canPowerOff: canPowerOff,
     hasOverlap: hasOverlap,
     modeString: modeString,
     monitorExpr: monitorExpr,
