@@ -112,3 +112,11 @@ test("canPowerOff keeps one display on across queued turn-offs", () => {
   assert.equal(Model.canPowerOff([], "eDP-1", {}), false)
   assert.equal(Model.canPowerOff([{ name: "eDP-1", enabled: true }], "eDP-1", {}), false)
 })
+
+test("pendingOff keeps turn-offs until Hyprland reports them", () => {
+  const live = [{ name: "eDP-1", enabled: true }, { name: "HDMI-A-1", enabled: false }]
+  assert.deepEqual(Model.pendingOff(live, { "eDP-1": true, "HDMI-A-1": true, "DP-1": true }), { "eDP-1": true })
+  assert.deepEqual(Model.pendingOff([], { "eDP-1": true }), { "eDP-1": true })
+  assert.deepEqual(Model.pendingOff(live, {}), {})
+  assert.equal(Model.canPowerOff(live.concat([{ name: "DP-1", enabled: true }]), "DP-1", Model.pendingOff(live, { "eDP-1": true })), false)
+})

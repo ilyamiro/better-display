@@ -49,6 +49,7 @@ Panel {
   property real wheelAccumulator: 0
   property var queue: []
   property var turnedOff: ({})
+  property bool busy: false
 
   property string focusSection: ""
   property int selectedIndex: 0
@@ -352,14 +353,16 @@ Panel {
 
   function finishPowerOff(name, raw) {
     var live = raw.length > 262144 ? [] : Model.parseDisplays(raw)
-    var command = Model.canPowerOff(live, name, turnedOff) ? powerCommand(name, false) : null
-    if (!command) {
-      runNext()
-      return
-    }
-    var off = Object.assign({}, turnedOff)
-    off[name] = true
+    var off = Model.pendingOff(live, turnedOff)
+    var command = Model.canPowerOff(live, name, off) ? powerCommand(name, false) : null
+    if (command) off[name] = true
     turnedOff = off
+    if (command) startAction(command, name)
+    else runNext()
+  }
+
+  function startAction(command, poweringOff) {
+    actionProc.poweringOff = poweringOff || ""
     actionProc.command = command
     actionProc.running = true
   }
@@ -374,20 +377,20 @@ Panel {
 
   function runAction(command) {
     queue = queue.concat([command])
-    if (!actionProc.running) runNext()
+    if (!busy) runNext()
   }
 
   function runNext() {
     if (queue.length === 0) {
-      turnedOff = ({})
+      busy = false
       refresh()
       return
     }
+    busy = true
     var next = queue[0]
     queue = queue.slice(1)
     if (next.power === undefined) {
-      actionProc.command = next
-      actionProc.running = true
+      startAction(next)
     } else if (!next.on) {
       powerCheck.target = next.power
       powerCheck.output = ""
@@ -401,8 +404,7 @@ Panel {
       var off = Object.assign({}, turnedOff)
       delete off[next.power]
       turnedOff = off
-      actionProc.command = command
-      actionProc.running = true
+      startAction(command)
     }
   }
 
@@ -566,6 +568,13 @@ Panel {
 
   Process {
     id: actionProc
+    property string poweringOff: ""
+    onExited: function(exitCode) {
+      if (exitCode === 0 || !poweringOff) return
+      var off = Object.assign({}, root.turnedOff)
+      delete off[poweringOff]
+      root.turnedOff = off
+    }
     onRunningChanged: if (!running) root.runNext()
   }
 

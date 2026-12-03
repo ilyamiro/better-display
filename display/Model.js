@@ -400,6 +400,21 @@ function nearestTextStop(px) {
   return Math.max(0, nearestIndex(TEXT_SIZE_STOPS, px))
 }
 
+function pendingOff(displays, turnedOff) {
+  var pending = {}
+  for (var name in turnedOff || {}) {
+    if (!turnedOff[name]) continue
+    if (!(displays || []).length) {
+      pending[name] = true
+      continue
+    }
+    for (var i = 0; i < displays.length; i++) {
+      if (displays[i].name === name && displays[i].enabled) pending[name] = true
+    }
+  }
+  return pending
+}
+
 if (typeof module !== "undefined") {
   module.exports = {
     SCALE_PRESETS: SCALE_PRESETS,
@@ -426,6 +441,7 @@ if (typeof module !== "undefined") {
     sameLayout: sameLayout,
     settleLayout: settleLayout,
     canPowerOff: canPowerOff,
+    pendingOff: pendingOff,
     hasOverlap: hasOverlap,
     modeString: modeString,
     monitorExpr: monitorExpr,
